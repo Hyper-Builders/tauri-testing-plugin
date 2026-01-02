@@ -1,0 +1,21 @@
+{
+  "name": "tauri-testing",
+  "version": "1.0.0",
+  "description": "Tauri v2 application testing with MCP bridge. 1 skill, 1 MCP server.",
+  "author": {
+    "name": "Juan Bermudez",
+    "url": "https://github.com/juanbermudez"
+  },
+  "homepage": "https://github.com/Hyper-Builders/tauri-testing-plugin",
+  "license": "MIT",
+  "keywords": ["tauri", "testing", "mcp", "desktop", "screenshot", "verification"],
+  "mcpServers": {
+    "tauri-testing": {
+      "command": "npx",
+      "args": ["-y", "tauri-mcp-server@latest"],
+      "env": {
+        "TAURI_MCP_SCREENSHOT_DIR": ".hyper/resources/screenshots"
+      }
+    }
+  }
+}

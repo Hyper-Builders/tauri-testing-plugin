@@ -1,0 +1,25 @@
+{
+  "name": "tauri-testing-marketplace",
+  "owner": {
+    "name": "Hyper Builders",
+    "url": "https://github.com/Hyper-Builders"
+  },
+  "metadata": {
+    "description": "Tauri testing plugin for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tauri-testing",
+      "description": "Tauri v2 application testing with MCP bridge. Screenshot capture, DOM interaction, and verification workflows. 1 skill, 1 MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Juan Bermudez",
+        "url": "https://github.com/juanbermudez"
+      },
+      "homepage": "https://github.com/Hyper-Builders/tauri-testing-plugin",
+      "tags": ["tauri", "testing", "mcp", "desktop", "verification"],
+      "source": "./plugins/tauri-testing"
+    }
+  ]
+}
